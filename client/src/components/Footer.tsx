@@ -11,6 +11,12 @@ const quickLinks = [
   { to: "/contact", label: "Contact Us" },
 ]
 
+const policyLinks = [
+  { to: "/privacy-policy", label: "Privacy Policy" },
+  { to: "/refund-policy", label: "Refund & Cancellation" },
+  { to: "/terms-and-conditions", label: "Terms & Conditions" },
+]
+
 export function Footer() {
   const year = new Date().getFullYear()
 
@@ -20,7 +26,7 @@ export function Footer() {
       <div className="absolute inset-0 bg-[#0a1014]/90" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3 lg:gap-10">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8 xl:gap-10">
           <div>
             <img
               src="/logo.png"
@@ -51,7 +57,25 @@ export function Footer() {
             </nav>
           </div>
 
-          <div className="md:col-span-2 lg:col-span-1">
+          <div>
+            <p className="font-display text-xl text-cream sm:text-2xl">Policies</p>
+            <nav aria-label="Legal policies" className="mt-5 flex flex-col gap-3">
+              {policyLinks.map((link) => (
+                <NavLink
+                  key={link.to}
+                  to={link.to}
+                  className="inline-flex items-center gap-2 text-sm text-cream/90 transition hover:text-accent-light"
+                >
+                  <span className="font-semibold text-accent" aria-hidden>
+                    »
+                  </span>
+                  {link.label}
+                </NavLink>
+              ))}
+            </nav>
+          </div>
+
+          <div className="sm:col-span-2 lg:col-span-1">
             <p className="font-display text-xl text-cream sm:text-2xl">Find Us</p>
             <address className="mt-5 space-y-2 text-sm not-italic leading-7 text-cream/80">
               <p>{deskLocation}</p>
@@ -79,24 +103,7 @@ export function Footer() {
 
       <div className="relative border-t border-cream/10">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center sm:px-6">
-          <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
-            <NavLink to="/privacy-policy" className="text-cream/55 transition hover:text-accent-light">
-              Privacy Policy
-            </NavLink>
-            <span className="hidden text-cream/25 sm:inline" aria-hidden>
-              ·
-            </span>
-            <NavLink to="/refund-policy" className="text-cream/55 transition hover:text-accent-light">
-              Refund &amp; Cancellation
-            </NavLink>
-            <span className="hidden text-cream/25 sm:inline" aria-hidden>
-              ·
-            </span>
-            <NavLink to="/terms-and-conditions" className="text-cream/55 transition hover:text-accent-light">
-              Terms &amp; Conditions
-            </NavLink>
-          </nav>
-          <p className="mt-3 text-xs text-cream/45">
+          <p className="text-xs text-cream/45">
             ©{year}, Twenty 4 Seven Travel. BR {businessRegistration}. All Rights Reserved.
           </p>
         </div>
