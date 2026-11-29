@@ -79,7 +79,24 @@ export function Footer() {
 
       <div className="relative border-t border-cream/10">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center sm:px-6">
-          <p className="text-xs text-cream/45">
+          <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+            <NavLink to="/privacy-policy" className="text-cream/55 transition hover:text-accent-light">
+              Privacy Policy
+            </NavLink>
+            <span className="hidden text-cream/25 sm:inline" aria-hidden>
+              ·
+            </span>
+            <NavLink to="/refund-policy" className="text-cream/55 transition hover:text-accent-light">
+              Refund &amp; Cancellation
+            </NavLink>
+            <span className="hidden text-cream/25 sm:inline" aria-hidden>
+              ·
+            </span>
+            <NavLink to="/terms-and-conditions" className="text-cream/55 transition hover:text-accent-light">
+              Terms &amp; Conditions
+            </NavLink>
+          </nav>
+          <p className="mt-3 text-xs text-cream/45">
             ©{year}, Twenty 4 Seven Travel. BR {businessRegistration}. All Rights Reserved.
           </p>
         </div>

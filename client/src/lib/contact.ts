@@ -24,7 +24,7 @@ export function whatsappUrl(digits: string) {
   return `https://wa.me/${digits}`
 }
 
-export const deskLocation = "Colombo, Sri Lanka"
+export const deskLocation = "T 117/111 A, Meethotamulla Road, Kolonnawa, Sri Lanka"
 export const supportEmail = "support@twenty4seventravel.com"
 export const businessRegistration = "WP/COL/KW/2026/00308"
 

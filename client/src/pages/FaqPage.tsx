@@ -13,8 +13,8 @@ const faqs = [
     a: "Figures are starting points per person. Hotels, flights, and season change the total. The desk tells you the real number after checking availability.",
   },
   {
-    q: "Can you help with visas?",
-    a: "We advise on timing and documents for common routes. For complex visas we point you to the right process and stay on the trip planning side.",
+    q: "Who handles passports and entry rules?",
+    a: "You are responsible for valid passports and any entry requirements for your route. We confirm flight and stay details; official embassy or government sources are the right place for entry rules.",
   },
   {
     q: "How fast do you reply?",

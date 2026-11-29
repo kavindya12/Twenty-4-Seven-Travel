@@ -7,6 +7,9 @@ import { HomePage } from "./pages/HomePage"
 import { NotFoundPage } from "./pages/NotFoundPage"
 import { TourDetailsPage } from "./pages/TourDetailsPage"
 import { FaqPage } from "./pages/FaqPage"
+import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage"
+import { RefundPolicyPage } from "./pages/RefundPolicyPage"
+import { TermsAndConditionsPage } from "./pages/TermsAndConditionsPage"
 import { ToursPage } from "./pages/ToursPage"
 
 export default function App() {
@@ -24,6 +27,9 @@ export default function App() {
           <Route path="faq" element={<FaqPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="contact" element={<ContactPage />} />
+          <Route path="privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="refund-policy" element={<RefundPolicyPage />} />
+          <Route path="terms-and-conditions" element={<TermsAndConditionsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
