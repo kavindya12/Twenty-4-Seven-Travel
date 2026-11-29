@@ -104,7 +104,7 @@ export function Footer() {
       <div className="relative border-t border-cream/10">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center sm:px-6">
           <p className="text-xs text-cream/45">
-            ©{year}, Twenty 4 Seven Travel. BR {businessRegistration}. All Rights Reserved.
+            ©{year}, Twenty 4 Seven Travel. All Rights Reserved.
           </p>
         </div>
       </div>
