@@ -7,12 +7,6 @@ export type ContactLine = {
 
 export const contactLines: ContactLine[] = [
   {
-    region: "Sri Lanka",
-    display: "+94 77 086 1851",
-    tel: "+94770861851",
-    whatsapp: "94770861851",
-  },
-  {
     region: "United Kingdom",
     display: "+44 7848 102798",
     tel: "+447848102798",
@@ -24,7 +18,10 @@ export function whatsappUrl(digits: string) {
   return `https://wa.me/${digits}`
 }
 
-export const deskLocation = "T 117/111 A, Meethotamulla Road, Kolonnawa, Sri Lanka"
+export const deskLocation = "Colombo, Sri Lanka"
+
+/** Phone numbers shown on the website. */
+export const publicContactLines = contactLines
 export const supportEmail = "support@twenty4seventravel.com"
 export const businessRegistration = "WP/COL/KW/2026/00308"
 

@@ -15,7 +15,7 @@ export function ContactPage() {
           alt=""
           className="absolute inset-0 h-full w-full object-cover motion-safe:animate-kenburns"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-teal-dark/80 via-teal-dark/45 to-teal-dark/25" />
+        <div className="absolute inset-0 bg-gradient-to-b from-teal-dark/60 via-teal-dark/30 to-teal-dark/15" />
         <div className="relative flex h-full flex-col gap-10 px-5 py-12 text-cream sm:px-10 sm:py-14 lg:justify-center lg:px-12 lg:py-10">
           <BlurFade delay={0.05}>
             <p className="font-script text-3xl text-[#7ecde0]">Twenty 4 Seven Travel</p>

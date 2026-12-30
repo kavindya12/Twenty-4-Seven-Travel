@@ -18,7 +18,7 @@ export function AboutPage() {
           <div className="surface-card grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-2">
             <img
               src={evoqueImages.about}
-              alt="A traveler looking over a city from a window"
+              alt="Traditional streets and architecture in Kyoto, Japan"
               className="h-72 w-full rounded-2xl object-cover sm:h-96"
             />
             <div className="space-y-4 text-base leading-7 text-mist sm:text-lg">

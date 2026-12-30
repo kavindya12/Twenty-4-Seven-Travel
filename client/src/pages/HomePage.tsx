@@ -46,7 +46,8 @@ export function HomePage() {
           alt=""
           className="absolute inset-0 h-full w-full object-cover animate-kenburns"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/45 to-ink/85" />
+        <div className="absolute inset-0 bg-gradient-to-b from-ink/40 via-ink/30 to-ink/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/75 via-ink/55 to-ink/15" />
         <FlightPathDecor variant="dark" className="opacity-50" />
         <div className="relative mx-auto flex min-h-[88vh] max-w-6xl flex-col justify-end px-4 pb-14 pt-28 sm:px-5 sm:pb-20 lg:pb-24">
           <BlurFade delay={0.05}>
@@ -105,7 +106,7 @@ export function HomePage() {
 
       <section id="testimonials" className="relative overflow-hidden py-16 sm:py-20">
         <img src={evoqueImages.testimonialsSky} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-cream/95 via-cream/90 to-cream/95" />
+        <div className="absolute inset-0 bg-gradient-to-b from-cream/88 via-cream/78 to-cream/88" />
         <TornEdge fill="#14181c" className="absolute top-0 left-0 w-full" />
         <div className="relative mx-auto max-w-6xl px-4 pt-10 sm:px-5 sm:pt-14">
           <SectionHeading
@@ -145,7 +146,7 @@ export function HomePage() {
           <BlurFade inView>
             <img
               src={evoqueImages.about}
-              alt="A traveler looking over a city from a window"
+              alt="Traditional streets and architecture in Kyoto, Japan"
               className="h-72 w-full rounded-2xl object-cover shadow-xl shadow-ink/10 sm:h-96"
             />
           </BlurFade>

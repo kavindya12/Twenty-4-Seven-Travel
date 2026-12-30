@@ -1,18 +1,21 @@
-/** Decorative & trip imagery from evoquetravels.lk (high-res WebP/JPEG). */
+/** Shared travel imagery served as optimized JPEGs by Unsplash. */
+const photo = (id: string, width = 1800) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`
+
 export const evoqueImages = {
-  hero: "https://evoquetravels.lk/wp-content/uploads/2026/03/1.webp",
-  outboundFeature: "https://evoquetravels.lk/wp-content/uploads/2026/03/Indonesia-scaled-2.webp",
-  testimonialsSky: "https://evoquetravels.lk/wp-content/uploads/2026/03/Whisk_5017950a8bd266dafba4070c71b185d4dr.webp",
-  specialOffer: "https://evoquetravels.lk/wp-content/uploads/2026/03/5.webp",
-  about: "https://evoquetravels.lk/wp-content/uploads/2025/07/professional-cyclist-women-1.webp",
-  footer: "https://evoquetravels.lk/wp-content/uploads/2026/03/6.webp",
-  trip1: "https://evoquetravels.lk/wp-content/uploads/2026/03/1.webp",
-  trip2: "https://evoquetravels.lk/wp-content/uploads/2026/03/2.webp",
-  trip3: "https://evoquetravels.lk/wp-content/uploads/2026/03/3.webp",
-  trip4: "https://evoquetravels.lk/wp-content/uploads/2026/03/4.webp",
-  trip5: "https://evoquetravels.lk/wp-content/uploads/2026/03/5.webp",
-  trip6: "https://evoquetravels.lk/wp-content/uploads/2026/03/6.webp",
-  trip7: "https://evoquetravels.lk/wp-content/uploads/2026/03/7.webp",
-  tripHeroWide: "https://evoquetravels.lk/wp-content/uploads/2026/03/3-1-990x490.jpeg",
-  tripBali: "https://evoquetravels.lk/wp-content/uploads/2026/03/Indonesia-scaled-2.webp",
+  hero: photo("photo-1530789253388-582c481c54b0", 2000),
+  outboundFeature: photo("photo-1514282401047-d79a71a590e8"),
+  testimonialsSky: photo("photo-1464822759023-fed622ff2c3b"),
+  specialOffer: photo("photo-1507525428034-b723cf961d3e"),
+  about: photo("photo-1493976040374-85c8e12f0c0e"),
+  footer: photo("photo-1469854523086-cc02fe5d8800"),
+  trip1: photo("photo-1588598198321-9735fd52455b"),
+  trip2: photo("photo-1514282401047-d79a71a590e8"),
+  trip3: photo("photo-1518509562904-e7ef99cdcc86"),
+  trip4: photo("photo-1546708973-b339540b5162"),
+  trip5: photo("photo-1493976040374-85c8e12f0c0e"),
+  trip6: photo("photo-1516483638261-f4dbaf036963"),
+  trip7: photo("photo-1469854523086-cc02fe5d8800"),
+  tripHeroWide: photo("photo-1514282401047-d79a71a590e8", 2000),
+  tripBali: photo("photo-1507525428034-b723cf961d3e"),
 } as const

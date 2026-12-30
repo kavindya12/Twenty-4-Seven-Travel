@@ -1,6 +1,6 @@
 import { NavLink } from "react-router-dom"
 import { FooterSocialLinks } from "./FooterSocialLinks"
-import { businessRegistration, contactLines, deskLocation, supportEmail } from "../lib/contact"
+import { businessRegistration, deskLocation, publicContactLines, supportEmail } from "../lib/contact"
 import { evoqueImages } from "../lib/evoqueAssets"
 
 const quickLinks = [
@@ -22,8 +22,8 @@ export function Footer() {
 
   return (
     <footer className="relative overflow-hidden bg-ink text-cream">
-      <img src={evoqueImages.footer} alt="" className="absolute inset-0 h-full w-full object-cover opacity-30" />
-      <div className="absolute inset-0 bg-[#0a1014]/90" />
+      <img src={evoqueImages.footer} alt="" className="absolute inset-0 h-full w-full object-cover opacity-45" />
+      <div className="absolute inset-0 bg-[#0a1014]/78" />
 
       <div className="relative mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8 xl:gap-10">
@@ -79,7 +79,7 @@ export function Footer() {
             <p className="font-display text-xl text-cream sm:text-2xl">Find Us</p>
             <address className="mt-5 space-y-2 text-sm not-italic leading-7 text-cream/80">
               <p>{deskLocation}</p>
-              {contactLines.map((line) => (
+              {publicContactLines.map((line) => (
                 <p key={line.tel}>
                   <a href={`tel:${line.tel}`} className="transition hover:text-accent-light">
                     {line.display}

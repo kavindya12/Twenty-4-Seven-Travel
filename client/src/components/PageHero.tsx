@@ -25,9 +25,9 @@ export function PageHero({
         <img
           src={image}
           alt=""
-          className={`absolute inset-0 h-full w-full object-cover opacity-45 ${kenBurns ? "animate-kenburns" : ""}`}
+          className={`absolute inset-0 h-full w-full object-cover opacity-60 ${kenBurns ? "animate-kenburns" : ""}`}
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-ink/95 via-teal-dark/85 to-ink/70" />
+        <div className="absolute inset-0 bg-gradient-to-br from-ink/80 via-teal-dark/60 to-ink/45" />
         <FlightPathDecor variant="dark" className="opacity-60" />
         <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-5 sm:py-20 lg:py-24">
           <BlurFade delay={0.05}>
